@@ -1,6 +1,6 @@
 ---
 name: "Jakub Mikuláštík"
-image: ""
+image: "/imgs/people/individuals/chlab/mikulastik_jakub.jpg"
 nickname: ""
 description: ""
 
