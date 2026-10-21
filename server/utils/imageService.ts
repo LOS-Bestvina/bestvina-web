@@ -41,7 +41,7 @@ const authorExtractors: Array<{ fromYear: number; toYear: number; extract: Autho
 	},
 	{
 		fromYear: 2024,
-		toYear: 2025,
+		toYear: 2030,
 		extract: filename => filename.split("__")?.at(2)?.split("_")?.at(0)?.split(".")[0]?.toLowerCase(),
 	},
 ];
