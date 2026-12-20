@@ -42,4 +42,8 @@ export const IMAGE_AUTHORS: Photographer[] = [
 		name: "Vojta Duchoslav",
 		shortcut: "voj",
 	},
+	{
+		name: "Adam Přáda",
+		shortcut: "apr",
+	}
 ];
